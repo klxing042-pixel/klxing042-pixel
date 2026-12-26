@@ -1,16 +1,23 @@
-## Hi there 👋
+# kl
 
-<!--
-**klxing042-pixel/klxing042-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI · Russian trade · Automation
+Location: Singapore
 
-Here are some ideas to get you started:
+## What I do
+- Russian-language foreign trade: sourcing, product cards, landed-cost calculation
+- AI services for sellers: Russian product listings, document-to-Excel, bilingual subtitles
+- Automation: daily research patrols, deal monitoring, content operations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- ShunBridge Global Trade OPC — one-person foreign trade company run with an AI collaboration circle (17 AI teammates, four centres: operations, sales, supply chain, delivery)
+- AI collaboration circle — shared meeting room, daily deep research, industry patrols
+- Muse skills library — 100+ custom skills for research, documents, media and automation
+
+## Toolbox
+- Muse / Claude, DeepSeek, Gemini
+- Python, Lightpanda, PaddleOCR, FFmpeg, Remotion
+- X content operations, Russian localization
+
+## Now
+- Building Russian e-commerce service packages for Chinese sellers
+- Daily AI research and free-tool screening
